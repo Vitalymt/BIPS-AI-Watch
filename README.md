@@ -102,8 +102,6 @@ Boot → downloads ota.json → compares version → if newer → updates
 
 ## Gallery
 
-![The clock stage](photos/ai-watch.jpg)
-*21:05 at night — the idle screen becomes a full-screen clock at minimum brightness*
 ![On the wrist](photos/ai-watch-wrist-face.jpg)
 *On the wrist — the face shows mood, while time, Wi-Fi and battery sit in the corners*
 ![Transparent case](photos/ai-watch-wrist-side.jpg)
