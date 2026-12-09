@@ -120,4 +120,7 @@ Boot → downloads ota.json → compares version → if newer → updates
 
 ## License
 
-Proprietary. All rights reserved.
+Docs, photos, branding: © Vitaly Mitrofanov. All rights reserved.
+
+The firmware runs on Xiaozhi ESP32 (MIT) and stays open — anyone can
+rebuild this device from off-the-shelf parts.
